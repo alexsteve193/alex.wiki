@@ -1,0 +1,8 @@
+
+	If you want to burn a hole in your pockets for the sake of comfort, then the chair by Elex is for you. The serenity-4d-[Massage Chairs Melbourne](https://www.elex.com.au/) is priced at $6990 and boasts of every imaginable hi-tech feature that are massage chairs Melbourne can come with. It has a number of adjustment settings, which make this chair capable of molding itself according to the size and shape of the user. It is quiet and doesn’t make any noise at all when it’s running. It is not only FDA-approved, but is the only [Massage Chairs Melbourne](https://www.elex.com.au/) that have proven therapeutic benefits. Not many chairs can boast of that.
+It has in-built Bluetooth, a music player, speakers, and is made and assembled in the US. It also has a voice control feature. On the downside, the serenity-4d massage chairs Melbourne is way too expensive than what most would like to spend on a [Massage Chairs Melbourne](https://www.elex.com.au/). Despite all the grand claims, there may still be users for whom this chair doesn’t work.
+The Dream Wave function of this chair involves vibrations and a rocking seat from side to side in an 8-shaped motion that’s believed to be relaxing. What’s more, even children (over 14 years) can use this chair, if they choose the Youth Program feature. This function is specially designed for children.
+Aside from being packed with features, this is also a very quiet model. It will not drown out the music that you put on while getting massaged chairs.
+However, the exorbitant price tag of $4500 isn’t appealing at all, considering this massage chairs Melbourne was last upgraded in 2019. For further details please visit our site:
+
+https://www.elex.com.au/ 
